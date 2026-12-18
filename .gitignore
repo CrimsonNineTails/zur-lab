@@ -1,0 +1,11 @@
+# Downloads and installs made by setup.py (Forge, Java, llama.cpp, models, compiled patch)
+/work/
+
+# Simulation output
+lab/**/runs/
+lab/**/tests/
+
+__pycache__/
+*.pyc
+*.part
+*.gguf
